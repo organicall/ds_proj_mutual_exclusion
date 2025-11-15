@@ -1,0 +1,229 @@
+[P0 @ 0.02s] Starting as initial token holder (PT).
+[P2 @ 1.11s] Wants to join session 3 for 0.96s.
+[P2 @ 1.11s] Different session active or no session. Sending RequestMsg to P0.
+[P0 @ 1.13s] Received RequestMsg from P2 while idle. Sending token.
+[P2 @ 1.16s] Got the token! Declaring SESSION 3 until 2.12.
+[P2 @ 1.16s] ==> ENTERED CS for session 3. Will stay for 0.96s.
+[P1 @ 1.17s] Heard declaration for SESSION 3 by P2.
+[P0 @ 1.18s] Heard declaration for SESSION 3 by P2.
+[P3 @ 1.18s] Heard declaration for SESSION 3 by P2.
+[P1 @ 1.21s] Wants to join session 1 for 0.84s.
+[P1 @ 1.21s] Different session active or no session. Sending RequestMsg to P2.
+[P2 @ 1.22s] Pivot: Appending Request from P1 to queue.
+[P2 @ 2.12s] <== EXITED CS for session 3.
+[P2 @ 2.12s] Pivot: My work is done and session 3 has expired.
+[P2 @ 2.12s] Passing token to P1 for session 1.
+[P1 @ 2.14s] Got the token! Declaring SESSION 1 until 2.98.
+[P1 @ 2.14s] ==> ENTERED CS for session 1. Will stay for 0.84s.
+[P3 @ 2.15s] Heard declaration for SESSION 1 by P1.
+[P2 @ 2.16s] Heard declaration for SESSION 1 by P1.
+[P0 @ 2.17s] Heard declaration for SESSION 1 by P1.
+[P2 @ 2.52s] Wants to join session 1 for 0.76s.
+[P2 @ 2.52s] Session is active but not enough time. Sending ExtensionMsg to P1.
+[P1 @ 2.54s] Pivot: Received ExtensionMsg from P2.
+[P1 @ 2.54s] Granting extension. New expiry: 3.74
+[P2 @ 2.56s] Extension granted! New expiry: 3.74.
+[P2 @ 2.56s] ==> ENTERED CS for session 1. Will stay for 0.76s.
+[P1 @ 2.98s] <== EXITED CS for session 1.
+[P2 @ 3.34s] <== EXITED CS for session 1.
+[P0 @ 3.57s] Wants to join session 2 for 0.57s.
+[P0 @ 3.57s] Different session active or no session. Sending RequestMsg to P1.
+[P1 @ 3.58s] Pivot: Appending Request from P0 to queue.
+[P2 @ 3.71s] Wants to join session 2 for 0.50s.
+[P2 @ 3.71s] Different session active or no session. Sending RequestMsg to P1.
+[P1 @ 3.73s] Pivot: Appending Request from P2 to queue.
+[P1 @ 3.75s] Pivot: My work is done and session 1 has expired.
+[P1 @ 3.75s] Passing token to P0 for session 2.
+[P0 @ 3.76s] Got the token! Declaring SESSION 2 until 4.33.
+[P0 @ 3.76s] ==> ENTERED CS for session 2. Will stay for 0.57s.
+[P2 @ 3.77s] Heard declaration for SESSION 2 by P0.
+[P2 @ 3.77s] This is my session! Joining concurrently.
+[P2 @ 3.77s] ==> ENTERED CS for session 2. Will stay for 0.50s.
+[P3 @ 3.78s] Heard declaration for SESSION 2 by P0.
+[P1 @ 3.78s] Heard declaration for SESSION 2 by P0.
+[P3 @ 3.88s] Wants to join session 2 for 0.85s.
+[P3 @ 3.88s] Session is active but not enough time. Sending ExtensionMsg to P0.
+[P0 @ 3.90s] Pivot: Received ExtensionMsg from P3.
+[P0 @ 3.90s] Granting extension. New expiry: 5.18
+[P3 @ 3.91s] Extension granted! New expiry: 5.18.
+[P3 @ 3.91s] ==> ENTERED CS for session 2. Will stay for 0.85s.
+[P2 @ 4.27s] <== EXITED CS for session 2.
+[P0 @ 4.33s] <== EXITED CS for session 2.
+[P0 @ 4.71s] Wants to join session 3 for 0.57s.
+[P0 @ 4.71s] Different session active or no session. Sending RequestMsg to P0.
+[P0 @ 4.73s] Pivot: Appending Request from P0 to queue.
+[P3 @ 4.77s] <== EXITED CS for session 2.
+[P3 @ 5.08s] Wants to join session 2 for 0.50s.
+[P3 @ 5.08s] Session is active but not enough time. Sending ExtensionMsg to P0.
+[P0 @ 5.10s] Pivot: Received ExtensionMsg from P3.
+[P0 @ 5.10s] Cannot extend again. Appending request from P3 to queue.
+[P0 @ 5.19s] Pivot: My work is done and session 2 has expired.
+[P0 @ 5.19s] Passing token to P0 for session 3.
+[P0 @ 5.20s] Got the token! Declaring SESSION 3 until 5.78.
+[P0 @ 5.20s] ==> ENTERED CS for session 3. Will stay for 0.57s.
+[P3 @ 5.22s] Heard declaration for SESSION 3 by P0.
+[P2 @ 5.22s] Heard declaration for SESSION 3 by P0.
+[P1 @ 5.22s] Heard declaration for SESSION 3 by P0.
+[P1 @ 5.42s] Wants to join session 2 for 0.54s.
+[P1 @ 5.42s] Different session active or no session. Sending RequestMsg to P0.
+[P0 @ 5.44s] Pivot: Appending Request from P1 to queue.
+[P0 @ 5.78s] <== EXITED CS for session 3.
+[P0 @ 5.78s] Pivot: My work is done and session 3 has expired.
+[P0 @ 5.78s] Passing token to P3 for session 2.
+[P3 @ 5.79s] Got the token! Declaring SESSION 2 until 6.30.
+[P3 @ 5.79s] ==> ENTERED CS for session 2. Will stay for 0.50s.
+[P1 @ 5.81s] Heard declaration for SESSION 2 by P3.
+[P1 @ 5.81s] This is my session, but not enough time. Requesting extension.
+[P0 @ 5.82s] Heard declaration for SESSION 2 by P3.
+[P2 @ 5.82s] Heard declaration for SESSION 2 by P3.
+[P3 @ 5.83s] Pivot: Received ExtensionMsg from P1.
+[P3 @ 5.83s] Granting extension. New expiry: 6.84
+[P1 @ 5.84s] Extension granted! New expiry: 6.84.
+[P1 @ 5.84s] ==> ENTERED CS for session 2. Will stay for 0.54s.
+[P2 @ 6.17s] Wants to join session 3 for 0.84s.
+[P2 @ 6.17s] Different session active or no session. Sending RequestMsg to P3.
+[P3 @ 6.18s] Pivot: Appending Request from P2 to queue.
+[P3 @ 6.31s] <== EXITED CS for session 2.
+[P3 @ 6.32s] Wants to join session 1 for 0.62s.
+[P3 @ 6.32s] Different session active or no session. Sending RequestMsg to P3.
+[P3 @ 6.33s] Pivot: Appending Request from P3 to queue.
+[P1 @ 6.39s] <== EXITED CS for session 2.
+[P1 @ 6.75s] Wants to join session 1 for 0.78s.
+[P1 @ 6.75s] Different session active or no session. Sending RequestMsg to P3.
+[P3 @ 6.76s] Pivot: Appending Request from P1 to queue.
+[P3 @ 6.84s] Pivot: My work is done and session 2 has expired.
+[P3 @ 6.84s] Passing token to P2 for session 3.
+[P2 @ 6.86s] Got the token! Declaring SESSION 3 until 7.71.
+[P2 @ 6.86s] ==> ENTERED CS for session 3. Will stay for 0.84s.
+[P1 @ 6.88s] Heard declaration for SESSION 3 by P2.
+[P3 @ 6.88s] Heard declaration for SESSION 3 by P2.
+[P0 @ 6.89s] Heard declaration for SESSION 3 by P2.
+[P2 @ 7.71s] <== EXITED CS for session 3.
+[P2 @ 7.71s] Pivot: My work is done and session 3 has expired.
+[P2 @ 7.71s] Passing token to P3 for session 1.
+[P3 @ 7.73s] Got the token! Declaring SESSION 1 until 8.35.
+[P3 @ 7.73s] ==> ENTERED CS for session 1. Will stay for 0.62s.
+[P2 @ 7.74s] Heard declaration for SESSION 1 by P3.
+[P2 @ 7.74s] Wants to join session 3 for 0.67s.
+[P2 @ 7.74s] Different session active or no session. Sending RequestMsg to P3.
+[P0 @ 7.75s] Heard declaration for SESSION 1 by P3.
+[P1 @ 7.75s] Heard declaration for SESSION 1 by P3.
+[P1 @ 7.75s] This is my session, but not enough time. Requesting extension.
+[P3 @ 7.76s] Pivot: Received ExtensionMsg from P1.
+[P3 @ 7.76s] Granting extension. New expiry: 9.14
+[P3 @ 7.78s] Pivot: Appending Request from P2 to queue.
+[P1 @ 7.79s] Extension granted! New expiry: 9.14.
+[P1 @ 7.79s] ==> ENTERED CS for session 1. Will stay for 0.78s.
+[P0 @ 8.22s] Wants to join session 3 for 0.62s.
+[P0 @ 8.22s] Different session active or no session. Sending RequestMsg to P3.
+[P3 @ 8.24s] Pivot: Appending Request from P0 to queue.
+[P3 @ 8.36s] <== EXITED CS for session 1.
+[P1 @ 8.58s] <== EXITED CS for session 1.
+[P1 @ 8.58s] Wants to join session 2 for 0.73s.
+[P1 @ 8.58s] Different session active or no session. Sending RequestMsg to P3.
+[P3 @ 8.59s] Pivot: Appending Request from P1 to queue.
+[P3 @ 9.14s] Pivot: My work is done and session 1 has expired.
+[P3 @ 9.14s] Passing token to P2 for session 3.
+[P2 @ 9.16s] Got the token! Declaring SESSION 3 until 9.83.
+[P2 @ 9.16s] ==> ENTERED CS for session 3. Will stay for 0.67s.
+[P1 @ 9.18s] Heard declaration for SESSION 3 by P2.
+[P3 @ 9.18s] Heard declaration for SESSION 3 by P2.
+[P0 @ 9.18s] Heard declaration for SESSION 3 by P2.
+[P0 @ 9.18s] This is my session! Joining concurrently.
+[P0 @ 9.18s] ==> ENTERED CS for session 3. Will stay for 0.62s.
+[P3 @ 9.65s] Wants to join session 3 for 0.91s.
+[P3 @ 9.65s] Session is active but not enough time. Sending ExtensionMsg to P2.
+[P2 @ 9.66s] Pivot: Received ExtensionMsg from P3.
+[P2 @ 9.66s] Granting extension. New expiry: 10.74
+[P3 @ 9.68s] Extension granted! New expiry: 10.74.
+[P3 @ 9.68s] ==> ENTERED CS for session 3. Will stay for 0.91s.
+[P0 @ 9.81s] <== EXITED CS for session 3.
+[P2 @ 9.83s] <== EXITED CS for session 3.
+[P2 @ 9.83s] Wants to join session 3 for 0.52s.
+[P2 @ 9.83s] Session is active and has enough time. Joining concurrently.
+[P2 @ 9.83s] ==> ENTERED CS for session 3. Will stay for 0.52s.
+[P2 @ 10.37s] <== EXITED CS for session 3.
+[P3 @ 10.60s] <== EXITED CS for session 3.
+[P2 @ 10.75s] Pivot: My work is done and session 3 has expired.
+[P2 @ 10.75s] Passing token to P1 for session 2.
+[P1 @ 10.77s] Got the token! Declaring SESSION 2 until 11.50.
+[P1 @ 10.77s] ==> ENTERED CS for session 2. Will stay for 0.73s.
+[P3 @ 10.79s] Heard declaration for SESSION 2 by P1.
+[P0 @ 10.79s] Heard declaration for SESSION 2 by P1.
+[P2 @ 10.79s] Heard declaration for SESSION 2 by P1.
+[P3 @ 10.81s] Wants to join session 2 for 0.97s.
+[P3 @ 10.81s] Session is active but not enough time. Sending ExtensionMsg to P1.
+[P1 @ 10.83s] Pivot: Received ExtensionMsg from P3.
+[P1 @ 10.83s] Granting extension. New expiry: 12.46
+[P3 @ 10.85s] Extension granted! New expiry: 12.46.
+[P3 @ 10.85s] ==> ENTERED CS for session 2. Will stay for 0.97s.
+[P0 @ 11.02s] Wants to join session 2 for 0.65s.
+[P0 @ 11.02s] Session is active but not enough time. Sending ExtensionMsg to P1.
+[P1 @ 11.04s] Pivot: Received ExtensionMsg from P0.
+[P1 @ 11.04s] Granting extension. New expiry: 13.11
+[P0 @ 11.06s] Extension granted! New expiry: 13.11.
+[P0 @ 11.06s] ==> ENTERED CS for session 2. Will stay for 0.65s.
+[P1 @ 11.50s] <== EXITED CS for session 2.
+[P1 @ 11.50s] Wants to join session 1 for 0.55s.
+[P1 @ 11.50s] Different session active or no session. Sending RequestMsg to P1.
+[P1 @ 11.51s] Pivot: Appending Request from P1 to queue.
+[P0 @ 11.72s] <== EXITED CS for session 2.
+[P3 @ 11.83s] <== EXITED CS for session 2.
+[P2 @ 13.11s] Wants to join session 2 for 0.93s.
+[P2 @ 13.11s] Session is active but not enough time. Sending ExtensionMsg to P1.
+[P1 @ 13.11s] Pivot: My work is done and session 2 has expired.
+[P1 @ 13.11s] Passing token to P1 for session 1.
+[P1 @ 13.13s] Got the token! Declaring SESSION 1 until 13.68.
+[P1 @ 13.13s] ==> ENTERED CS for session 1. Will stay for 0.55s.
+[P3 @ 13.15s] Heard declaration for SESSION 1 by P1.
+[P2 @ 13.15s] Heard declaration for SESSION 1 by P1.
+[P1 @ 13.15s] Pivot: Received ExtensionMsg from P2.
+[P1 @ 13.15s] Granting extension. New expiry: 14.61
+[P0 @ 13.15s] Heard declaration for SESSION 1 by P1.
+[P2 @ 13.17s] Extension granted! New expiry: 14.61.
+[P3 @ 13.30s] Wants to join session 2 for 0.77s.
+[P3 @ 13.30s] Different session active or no session. Sending RequestMsg to P1.
+[P1 @ 13.32s] Pivot: Appending Request from P3 to queue.
+[P1 @ 13.68s] <== EXITED CS for session 1.
+[P1 @ 13.68s] Wants to join session 2 for 0.83s.
+[P1 @ 13.68s] Different session active or no session. Sending RequestMsg to P1.
+[P1 @ 13.69s] Pivot: Appending Request from P1 to queue.
+[P0 @ 14.52s] Wants to join session 3 for 0.57s.
+[P0 @ 14.52s] Different session active or no session. Sending RequestMsg to P1.
+[P1 @ 14.54s] Pivot: Appending Request from P0 to queue.
+[P1 @ 14.61s] Pivot: My work is done and session 1 has expired.
+[P1 @ 14.61s] Passing token to P3 for session 2.
+[P3 @ 14.63s] Got the token! Declaring SESSION 2 until 15.40.
+[P3 @ 14.63s] ==> ENTERED CS for session 2. Will stay for 0.77s.
+[P0 @ 14.65s] Heard declaration for SESSION 2 by P3.
+[P1 @ 14.65s] Heard declaration for SESSION 2 by P3.
+[P1 @ 14.65s] This is my session, but not enough time. Requesting extension.
+[P2 @ 14.66s] Heard declaration for SESSION 2 by P3.
+[P2 @ 14.66s] This is my session, but not enough time. Requesting extension.
+[P3 @ 14.68s] Pivot: Received ExtensionMsg from P2.
+[P3 @ 14.68s] Granting extension. New expiry: 16.33
+[P3 @ 14.69s] Pivot: Received ExtensionMsg from P1.
+[P3 @ 14.69s] Extension already covers request. Informing P1.
+[P2 @ 14.70s] Extension granted! New expiry: 16.33.
+[P2 @ 14.70s] ==> ENTERED CS for session 2. Will stay for 0.93s.
+[P1 @ 14.71s] Extension granted! New expiry: 16.33.
+[P1 @ 14.71s] ==> ENTERED CS for session 2. Will stay for 0.83s.
+[P0 @ 15.02s] Simulation time over. Initiating graceful shutdown...
+[P2 @ 15.03s] Received TERMINATE. Entering shutdown drain mode.
+[P1 @ 15.04s] Received TERMINATE. Entering shutdown drain mode.
+[P3 @ 15.04s] Received TERMINATE. Entering shutdown drain mode.
+[P3 @ 15.41s] <== EXITED CS for session 2.
+[P3 @ 15.42s] Shutting down.
+[P1 @ 15.55s] <== EXITED CS for session 2.
+[P1 @ 15.56s] Shutting down.
+[P2 @ 15.64s] <== EXITED CS for session 2.
+[P2 @ 15.65s] Shutting down.
+[P2 @ 15.65s] Acknowledged TERMINATE. Entering drain mode.
+[P1 @ 15.65s] Acknowledged TERMINATE. Entering drain mode.
+[P3 @ 15.65s] Acknowledged TERMINATE. Entering drain mode.
+[P0 @ 15.65s] All ranks acknowledged shutdown. Beginning drain phase.
+[P0 @ 15.67s] Shutting down.
+[P0 @ 15.96s] Acknowledged TERMINATE. Entering drain mode.
+[P3 @ 15.96s] All processes drained messages. Safe to finalize.
+[P1 @ 15.96s] All processes drained messages. Safe to finalize.
+[P2 @ 15.96s] All processes drained messages. Safe to finalize.
